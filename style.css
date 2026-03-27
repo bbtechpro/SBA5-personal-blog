@@ -1,0 +1,80 @@
+/* Apply basic styling to make the application clean, readable, and user-friendly.
+Style the form, input fields, buttons, and the display area for posts.
+Style the error messages to be noticeable (e.g., red text). */
+
+body{
+    background-color: wheat;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.form {
+  width: 60vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+.aside {
+  width: 40vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.aside img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* To handle possible overflow if we add too many fields */
+.form {
+  overflow-y: auto;
+}
+
+/* CSS for Pseudo-classes to indicate valid/invalid input */
+input:required {
+  border-left: 5px solid orange;
+}
+ 
+input:invalid {
+  border-left: 5px solid red;
+  background-color: #ffe0e0;
+}
+ 
+input:valid {
+  border-left: 5px solid green;
+}
+ 
+input:focus:invalid {
+  outline: none; /* Avoid double indication of error */
+}
+ 
+/* Styling error messages (often shown via JavaScript) */
+.error-message {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
