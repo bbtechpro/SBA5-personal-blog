@@ -1,4 +1,4 @@
-<!-- Your Interactive Personal Blog Platform must include the following features:
+Description of my “Interactive Personal Blog Platform”, which tested my ability to manipulate the DOM, handle user events, implement form validation, and utilize localStorage for data persistence. My project includes the following features:
 
 Create New Posts:
 - A form with fields for a post title and post content (e.g., using <input type="text"> for title and <textarea> for content).
@@ -21,16 +21,16 @@ Data Persistence with localStorage:
 - When the page is loaded or refreshed, any posts previously saved in localStorage should be retrieved and displayed.
 - Updates (from edits) and deletions must also be reflected in localStorage.
 
-Test All Features Thoroughly:
-Adding new posts with valid and invalid data.
-Display of posts.
-Editing posts (ensure correct post is updated).
-Deleting posts.
-Persistence: Refresh the page, close and reopen the browser to ensure posts are saved and loaded correctly from localStorage.
-Review Code: Check for any errors, improve readability, and add comments where necessary.
+I tested all features thoroughly:
+✅Adding new posts with valid and invalid data.
+✅Display of posts.
+✅Editing posts (ensure correct post is updated).
+✅Deleting posts.
+✅Persistence: Refresh the page, close and reopen the browser to ensure posts are saved and loaded correctly from localStorage.
+✅Review Code: Check for any errors, improve readability, and add comments where necessary.
 
-A README.md file. This file should include:
-A brief description of your project.
-Instructions on how to run the application (if anything beyond opening index.html in a browser is needed).
 A reflection on your development process, challenges faced, and how you overcame them.
-Any known issues or features not implemented. -->
+
+After my first attempt at implementation, the local storage was not holding the data. I finally re-read the last part of the lab instructions that stated, "Utility Functions (Optional but Recommended): Consider helper functions for tasks like generating unique IDs, saving to localStorage, loading from localStorage, etc.", and I researched how to implement a helper function for setting up the sving to and retrieving from localStorage. Then running the developer mode in the browser, I could see the vaules stored in localStorage. It also reacted appropriately when adding, editing, and deleting posts.
+
+No known remaining issues and all features are implemented.
